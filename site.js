@@ -9,10 +9,18 @@
   let paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let current = -1;
 
+  // The page holds each screen's finished picture, for when it can't play (Low
+  // Power Mode, Reduce Motion). One that will play waits on its first picture.
+  const poster = (v, end) => {
+    const src = v.getAttribute('src').replace('.mp4', end ? '-end.jpg' : '.jpg');
+    if (v.getAttribute('poster') !== src) v.setAttribute('poster', src);
+  };
+  if (!paused) phones.forEach((p) => poster(p.querySelector('video'), false));
+
   const play = (i) => {
     phones.forEach((p, k) => {
       const v = p.querySelector('video');
-      if (k === i && !paused) v.play().catch(() => {});
+      if (k === i && !paused) v.play().catch((e) => { if (e.name === 'NotAllowedError') poster(v, true); });
       else v.pause();
     });
   };
