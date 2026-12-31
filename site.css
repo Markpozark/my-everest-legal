@@ -23,6 +23,8 @@ a{color:inherit}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(13,11,17,.62),transparent 20%),linear-gradient(to top,var(--page) 0,rgba(13,11,17,.86) 22%,rgba(13,11,17,.35) 48%,transparent 66%)}
 /* On a phone, the climber stands just above the email box, however tall the screen. */
 @media (max-width:480px){.hero-text>p{max-width:21em}.hero picture img{height:max(420px,calc(157svh - 512px));-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}}
+/* Narrow screens put the words over the bright clouds: a shade that starts just above the headline and follows the text, however long it is. */
+@media (max-width:799px){.hero-text::before{content:"";position:absolute;z-index:-1;inset:-110px -100vw 0 0;background:linear-gradient(to bottom,transparent,rgba(13,11,17,.42) 110px,rgba(13,11,17,.54) 230px,rgba(13,11,17,.54))}.hero .hero-text>p{color:#fff}}
 @keyframes settle{from{transform:scale(1.07)}}
 .hero-text{position:relative;z-index:1;padding:0 var(--side) clamp(40px,7vh,88px);max-width:1100px}
 h1{font-size:clamp(46px,7.6vw,112px);line-height:.98;max-width:10.5ch}
