@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MyEverest: climb your goals, together</title>
-<meta name="description" content="Say what you want to do and get small steps you can follow. For busy minds, people with ADHD, teachers, travellers, gym regulars and anyone who does more together. Launching soon on the App Store.">
+<meta name="description" content="Turn a big goal into small steps, then climb it with people you know — challenges, streaks and workouts in one app. Join the waitlist for the iPhone launch.">
 <meta property="og:title" content="MyEverest: climb your goals, together">
-<meta property="og:description" content="Say what you want to do and get small steps you can follow. For busy minds, people with ADHD, teachers, travellers, gym regulars and anyone who does more together. Launching soon on the App Store.">
+<meta property="og:description" content="Turn a big goal into small steps, then climb it with people you know — challenges, streaks and workouts in one app. Join the waitlist for the iPhone launch.">
 <meta property="og:image" content="https://myeverest.app/media/share.jpg">
 <meta property="og:url" content="https://myeverest.app/">
 <meta name="twitter:card" content="summary_large_image">
@@ -14,6 +14,19 @@
 <link rel="icon" href="/icon.png">
 <link rel="preload" href="/fonts/Figtree_600SemiBold.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/site.css">
+<style>
+.join{display:flex;flex-wrap:wrap;gap:12px;align-items:center;max-width:540px}
+.join input[type=email]{flex:1 1 220px;min-height:54px;padding:0 22px;border-radius:99px;border:1px solid #3a3249;background:var(--raised);color:var(--text);font:inherit}
+.join input[type=email]::placeholder{color:#8f99aa}
+.join input[type=email]:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+.join button{border:0;font:inherit;cursor:pointer}
+.join .trap{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.join-msg{flex:1 0 100%;margin:0;min-height:1.3em;color:var(--mint);font-weight:600}
+.join-msg[data-err]{color:#ff9288}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.end .join{margin:26px auto 0;justify-content:center}
+.hero-text .soon{display:block;margin-top:14px;font-weight:400;color:var(--soft)}
+</style>
 </head>
 <body id="top">
 <header class="bar">
@@ -24,8 +37,16 @@
 <picture><source media="(min-width: 800px)" srcset="/media/hero-wide.jpg"><img src="/media/hero-tall.jpg" alt="A climber in a red jacket on a rocky peak, looking out over a sea of clouds" fetchpriority="high"></picture>
 <div class="hero-text">
 <h1>Climb your goals, together</h1>
-<p>Big plans are hard to start. Say what you want to do, and get small steps you can follow, on your own or with other people.</p>
-<div class="get"><a class="pill" href="#who">See how it helps <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a><span class="soon">Launching soon on the App Store</span></div>
+<p>Big plans are hard to start. Say what you want to do, and get small steps you can follow — then climb them with people you know.</p>
+<form class="join" data-join="hero">
+<label class="sr" for="join-email-hero">Email address</label>
+<input id="join-email-hero" type="email" name="email" required autocomplete="email" placeholder="you@example.com" spellcheck="false">
+<input class="trap" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="pill" type="submit">Join the waitlist</button>
+<p class="join-msg" role="status" aria-live="polite"></p>
+</form>
+<span class="soon">Launching soon on the App Store. For iPhone.</span>
+<div class="get"><a class="pill" href="#who" style="background:transparent;color:#fff;border:1px solid #3a3249">See how it helps <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div>
 </div>
 </section>
 <section class="who" id="who">
@@ -34,29 +55,8 @@
 <li>
 <h3>Planning is the hard part</h3>
 <div>
-<p>If you have ADHD, or a disability that makes it hard to plan, you don’t have to work out the steps alone. Say what you want to do, and your guide breaks it into small ones. You always see what’s next, not a wall of things to do. Leave something unfinished, and your guide checks in to help you pick it back up.</p>
+<p>Knowing what you want is easy. Working out the first step isn’t. Say what you want to do, and your guide breaks it into small ones. You always see what’s next, not a wall of things to do. Leave something unfinished, and your guide checks in to help you pick it back up.</p>
 <a href="#ai">See a plan being made <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
-</div>
-</li>
-<li>
-<h3>You teach, and you plan all year</h3>
-<div>
-<p>Lay out a term or a unit as steps with dates, and keep the daily jobs in a checklist. When a plan works, share it so another teacher can use it too.</p>
-<a href="#journey">See a journey <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
-</div>
-</li>
-<li>
-<h3>You love to travel</h3>
-<div>
-<p>Keep every place you’ve been on one map, with your photos and notes. Make your best list public, and help someone else plan their trip.</p>
-<a href="#trip">See a place list <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
-</div>
-</li>
-<li>
-<h3>You know the best spots in town</h3>
-<div>
-<p>The quiet café, the hidden bar, the park nobody talks about. Put them in a list, then send it to people you know or share it with everyone.</p>
-<a href="#explore">See what people share <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
 </div>
 </li>
 <li>
@@ -130,6 +130,13 @@
 <section class="end">
 <h2>Your summit is waiting</h2>
 <p class="soon">Launching soon on the App Store</p>
+<form class="join" data-join="end">
+<label class="sr" for="join-email-end">Email address</label>
+<input id="join-email-end" type="email" name="email" required autocomplete="email" placeholder="you@example.com" spellcheck="false">
+<input class="trap" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="pill" type="submit">Join the waitlist</button>
+<p class="join-msg" role="status" aria-live="polite"></p>
+</form>
 <p>For iPhone.</p>
 </section>
 </main>
@@ -144,5 +151,23 @@
 </div>
 </footer>
 <script src="/site.js"></script>
+<script>
+(function(){
+var U='https://dbdhykwmsnyapuwsynko.supabase.co/rest/v1/waitlist';
+var K='sb_publishable_2zq2P-p5VxxIouGxtq44Pw_-iKcmKGQ';
+document.querySelectorAll('[data-join]').forEach(function(f){
+f.addEventListener('submit',function(e){
+e.preventDefault();
+if(f.company.value)return;
+var msg=f.querySelector('.join-msg'),btn=f.querySelector('button');
+msg.removeAttribute('data-err');msg.textContent='';btn.disabled=true;
+fetch(U,{method:'POST',headers:{'apikey':K,'Authorization':'Bearer '+K,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify({email:f.email.value.trim(),source:f.dataset.join})})
+.then(function(r){
+if(r.ok||r.status===409){f.innerHTML='<p class="join-msg">Thanks \u2014 we\u2019ll email you the day it lands.</p>';}
+else{throw 0;}})
+.catch(function(){msg.setAttribute('data-err','');msg.textContent='That didn\u2019t go through. Try again, or email support@myeverest.app.';btn.disabled=false;});
+});});
+})();
+</script>
 </body>
 </html>
